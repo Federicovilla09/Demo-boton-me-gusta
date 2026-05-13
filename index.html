@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Botón Me gusta</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="like-wrapper">
+    <button id="likeBtn" class="like-btn" aria-label="Me gusta" disabled>
+      <svg class="heart" viewBox="0 0 32 29" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M23.6 0c-3.4 0-6.3 2-7.6 4.9C14.7 2 11.8 0 8.4 0 3.8 0 0 3.8 0 8.4c0 9.2 16 20.6 16 20.6s16-11.4 16-20.6C32 3.8 28.2 0 23.6 0z"/>
+      </svg>
+      <span id="badge" class="badge" aria-live="polite">0</span>
+    </button>
+    <p id="status" class="status">Conectando…</p>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
